@@ -28,10 +28,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run tests
-        run: ./gradlew test
+        run: ./app/gradlew -p app test
 
       - name: Build JAR
-        run: ./gradlew bootJar
+        run: ./app/gradlew -p app bootJar
 
       - name: Upload JAR artifact
         uses: actions/upload-artifact@v4
